@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pool Coach — pool and hot tub chemistry, offline</title>
+<meta name="description" content="Dip a test strip, tap the matching colours, get the exact dose for your pool or hot tub. No account, no internet, no ads.">
+<style>
+:root {
+  color-scheme: light dark;
+  --bg: #F3FAFC;
+  --text: #171C1E;
+  --muted: #3F484B;
+  --accent: #A8EDFF;
+  --on-accent: #001F27;
+  --line: #BFC8CB;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #0E1416;
+    --text: #DEE3E5;
+    --muted: #BFC8CB;
+    --accent: #004E5B;
+    --on-accent: #A8EDFF;
+    --line: #3F484B;
+  }
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  padding: 6vh 5vw 8vh;
+  background: var(--bg);
+  color: var(--text);
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  line-height: 1.6;
+}
+main { max-width: 40rem; margin: 0 auto; }
+h1 { font-size: clamp(2rem, 6vw, 3rem); margin: 0 0 .3em; letter-spacing: -.02em; }
+.sub { font-size: clamp(1.05rem, 3vw, 1.35rem); color: var(--muted); margin: 0 0 2.4rem; }
+.points { display: grid; gap: .9rem; margin: 0 0 2.4rem; padding: 0; list-style: none; }
+.points li {
+  background: var(--accent);
+  color: var(--on-accent);
+  border-radius: 1rem;
+  padding: 1rem 1.2rem;
+  font-size: clamp(1rem, 2.5vw, 1.1rem);
+}
+h2 { font-size: clamp(1.15rem, 3vw, 1.4rem); margin: 2.2rem 0 .6rem; }
+ul.plain { padding-left: 1.3rem; }
+ul.plain li { margin: .4rem 0; }
+a { color: inherit; text-decoration: underline; text-underline-offset: 2px; }
+footer { margin-top: 3rem; padding-top: 1.2rem; border-top: 1px solid var(--line); color: var(--muted); font-size: .95rem; }
+</style>
+</head>
+<body>
+<main>
+
+<h1>Pool Coach</h1>
+<p class="sub">
+  Dip a test strip, tap the colours that match, and get the exact amount to add — for your
+  pool or your hot tub.
+</p>
+
+<ul class="points">
+  <li><strong>No account.</strong> No email, no phone number, no home address.</li>
+  <li><strong>No internet.</strong> The app has no network permission at all, so your
+      readings cannot leave the phone.</li>
+  <li><strong>No ads, no tracking.</strong> Nothing is measured about you.</li>
+  <li><strong>Any size.</strong> A 400-gallon hot tub works the same as a 30,000-gallon
+      pool, with the targets each one actually needs.</li>
+</ul>
+
+<h2>What it does</h2>
+<ul class="plain">
+  <li>Works out your water volume from shape, size and depth — feet or metres.</li>
+  <li>Turns five strip readings into doses of the products you already have in the shed:
+      liquid chlorine, cal-hypo, dichlor, trichlor, baking soda, soda ash, borax, acid,
+      calcium chloride, stabilizer.</li>
+  <li>Holds back a dose when another reading has to be fixed first, instead of sending you
+      out for soda and acid on the same trip.</li>
+  <li>Says how much water to replace when chemistry cannot bring a reading down —
+      as a percentage and in litres or gallons, not as a vague suggestion.</li>
+  <li>Keeps a log of your tests, and can remind you weekly.</li>
+  <li>Speaks English, Russian, German, Spanish, French and Italian, with numbers written
+      the way your country writes them.</li>
+</ul>
+
+<h2>Where the numbers come from</h2>
+<p>
+  Targets follow ANSI/APSP/ICC-11 2019, the American national standard for water quality,
+  with the CDC Model Aquatic Health Code for the parts where hot tubs differ from pools.
+  Dosing was checked against Pool Math and the Indiana Department of Health dosing table.
+</p>
+
+<footer>
+  <a href="privacy.html">Privacy policy</a> · Developer: narvinIR ·
+  <a href="mailto:rocket.8.fermenting@gmail.com">rocket.8.fermenting@gmail.com</a>
+</footer>
+
+</main>
+</body>
+</html>
